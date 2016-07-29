@@ -1,5 +1,5 @@
 Please add your ideas for August@UOG here. Thanks!
-***
+
 What are we going to do?! Time is short!
 I'll spit out a few general ideas. Please help me solidify it.
 
