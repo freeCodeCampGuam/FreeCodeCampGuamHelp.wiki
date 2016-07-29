@@ -1,4 +1,4 @@
 # Sidebar
 ***
-Home
-August @ UOG
+* Home
+* August @ UOG
