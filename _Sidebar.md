@@ -1,4 +1,4 @@
 # Sidebar
 ***
 * Home
-* August @ UOG
+* [August@UOG](https://github.com/FreeCodeCampGuam/FreeCodeCampGuamHelp/wiki/August@UOG)
