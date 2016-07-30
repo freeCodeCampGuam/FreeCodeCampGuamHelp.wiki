@@ -49,3 +49,5 @@ Work on projects in groups or Compete in challenges
 Climb the leaderboard
 
 Maybe prizes for highest in leaderboard as well as prizes for the competitions?
+
+Maybe make our own simple challenges and people will use repl.it to solve it. Since it is on repl.it, we can show some of the people's solutions showing there are different ways to come to the same solution.
