@@ -8,46 +8,46 @@ pair/group people up?
 
 Weeks:
 
-Introduction to FreeCodeCamp
+1. Introduction to FreeCodeCamp
 
-Explanation of what it is, its resources, and our goals as the local chapter.
+  1. Explanation of what it is, its resources, and our goals as the local chapter.
 
-Icebreakers. Overview of what is currently covered and what you can expect to learn now and in the future.
+  2. Icebreakers. Overview of what is currently covered and what you can expect to learn now and in the future.
 
-Setting everyone up with the system / introduction to the community chat.
+  3. Setting everyone up with the system / introduction to the community chat.
 
-Start on HTML/CSS
+  4. Start on HTML/CSS
 
-HTML Projects
+2. HTML Projects
 
-Finish HTML/CSS/Bootstrap
+  1. Finish HTML/CSS/Bootstrap/jQuery
 
-Work on HTML projects individually or in groups
+  2. Work on HTML projects individually or in groups
 
-Show and tell ^
+  3. Show and tell ^
 
-Sneak peak of JavaScript
+  4. Sneak peak of JavaScript
 
-Basic JavaScript
+3. Basic JavaScript
 
-Self-paced, group study of JS
+  1. Self-paced, group study of JS
 
-Explanation of core principles as well as practice with hand-crafted challenges
+  2. Explanation of core principles as well as practice with hand-crafted challenges
 
-Think about non-profits to help / projects to do.
+  3. Think about non-profits to help / projects to do.
 
-Advanced JS, Projects, Competitions
+4. Advanced JS, Projects, Competitions
 
-Continue JS
+  1. Continue JS
 
-Introduce to community’s active projects and gamified coding challenges
+  2. Introduce to community’s active projects and gamified coding challenges
 
-Group activities
+  3. Group activities
 
-Work on projects in groups or Compete in challenges
+    1. Work on projects in groups or Compete in challenges
 
-Climb the leaderboard
+    2. Climb the leaderboard
 
-Maybe prizes for highest in leaderboard as well as prizes for the competitions?
+    3. Maybe prizes for highest in leaderboard as well as prizes for the competitions?
 
 Maybe make our own simple challenges and people will use repl.it to solve it. Since it is on repl.it, we can show some of the people's solutions showing there are different ways to come to the same solution.
